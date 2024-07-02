@@ -26,6 +26,7 @@ gitet mindenki tudja hogy kell, nem részletezem. alapból nincsen beépítve, d
 
 #### setup
 valszeg csak új projektnél fog kelleni de:
+
 0. kicsomagolod a plugint `res/addons/`-ba
 1. kapcsoljuk be: Project > Version Control Settings... > Connect to VCS
 2. higgadt keretek között töltsünk el 2 órát azzal hogy setupoljuk a github ssh kulcsunkat
