@@ -1,4 +1,10 @@
-godot tutorial idunno
+# Godot tutorial
+<sub>
+psszt... arra oldalt vannak a fejezetek -->
+</sub>
 
-ha esetleg nem látnád hogy oldalt ott vannak a fejezetek akkor:
-// fejezetek or idk
+## Hivatalos doksi
+
+https://docs.godotengine.org/en/stable/index.html
+
+amúgy érdemes ezt is olvasgatni, a jegyzetemben vannak hiányosságok, főleg a node specifikus dolgok
