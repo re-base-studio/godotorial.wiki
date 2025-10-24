@@ -26,6 +26,8 @@ To push the current branch and set the remote as upstream, use
     git push --set-upstream origin solaris
 ```
 
+## [.tscn fájlok conflictolnak](#tscn_conflict)
+
 
 <a id="remote_rejected"></a>
 # A terminálom azt mondja, hogy "failed to push some refs"
@@ -111,6 +113,17 @@ Ez beállítja neked, hogy minden push-t úgy érzékeljen, hogy ott van benne a
 $ git config --global push.default=current
 ```
 [Hosszabb magyarázat](https://stackoverflow.com/questions/37770467/why-do-i-have-to-git-push-set-upstream-origin-branch)
+
+<a id="tscn_conflict"></a>
+# Hogyan oldjunk fel tscn conflictot?
+## Fix:
+```sh
+$ git checkout --ours <fájl>
+VAGY
+$ git checkout --theirs <fájl>
+```
+## Magyarázat:
+Ha merge-ölsz és conflictol a fájl akkor 1:1 tudod checkoutolni a másik ágról jövő verziót (`--theirs`) vagy a saját verziódat (`--ours`). Ez akkor is nagyon hasznos ha már akkora a tscn fájl hogy egyszerűen nem tudja betölteni a diffet semmi sem. Mindig az ours az lesz amelyik branchen te éppen checkoutolva vagy (pl mainre merge-ölésnél a main, rebase-nél a feature branch).
 
 # TODO:
 - [x] automatic --set-upstream
